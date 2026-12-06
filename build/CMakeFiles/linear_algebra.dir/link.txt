@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc lib\liblinear_algebra.a CMakeFiles/linear_algebra.dir/src/main.cc.obj
+C:\msys64\ucrt64\bin\ranlib.exe lib\liblinear_algebra.a

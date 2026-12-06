@@ -1,0 +1,4 @@
+C:/Users/omarm/Code/VulkTorch/build/CMakeFiles/linear_algebra.dir
+C:/Users/omarm/Code/VulkTorch/build/CMakeFiles/compile_shaders.dir
+C:/Users/omarm/Code/VulkTorch/build/CMakeFiles/edit_cache.dir
+C:/Users/omarm/Code/VulkTorch/build/CMakeFiles/rebuild_cache.dir
